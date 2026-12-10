@@ -1,7 +1,5 @@
 # ✿ ARSIPLY — Aplikasi Kompresi Berkas (Python)
 
-By: Fatihah Zahrani
-
 Aplikasi mini ala WinRAR / 7-Zip dengan **algoritma kompresi buatan sendiri**
 (tanpa zlib/gzip/zipfile untuk kompresinya). Bekerja pada file asli di Windows
 (juga Linux/macOS) dengan tampilan GUI soft pink & ungu.
@@ -77,8 +75,7 @@ lalu daftarkan di `core/algoritma/__init__.py`. Pilihan di GUI otomatis menyesua
 ukuran mentah(8) | CRC32(4) | muatan terkompresi`
 
 ## Catatan
-- Algoritma ditulis Python murni demi belajar, jadi file ratusan MB akan lama
-  dan memakai RAM sebesar isi data. Cocok untuk file/folder ukuran kecil–sedang.
+- Algoritma ditulis Python murni, jadi file ratusan MB akan lama dan memakai RAM sebesar isi data. Cocok untuk file/folder ukuran kecil–sedang.
 - Rasio Kompresi = (1 − ukuran hasil / ukuran asli) × 100%. Nilai negatif berarti
   data sudah padat (mis. JPG/ZIP) sehingga hasil malah membesar.
 - Jadikan .exe: `pip install pyinstaller` lalu `pyinstaller --noconsole --onefile main.py`
